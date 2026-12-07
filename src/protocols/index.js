@@ -87,6 +87,12 @@
 /** @typedef {import('./sda-protocol.js').SdaRecoveryOptions} SdaRecoveryOptions */
 /** @typedef {import('./sda-protocol.js').SdaRecoveryResult} SdaRecoveryResult */
 
+/** @typedef {import('./x402-protocol.js').X402ProtocolConfig} X402ProtocolConfig */
+/** @typedef {import('./x402-protocol.js').X402PaymentIntent} X402PaymentIntent */
+/** @typedef {import('./x402-protocol.js').X402TypedData} X402TypedData */
+/** @typedef {import('./x402-protocol.js').X402AuthorizeRequest} X402AuthorizeRequest */
+/** @typedef {import('./x402-protocol.js').X402AuthorizeResult} X402AuthorizeResult */
+
 /** @typedef {import('./errors.js').SwapErrorOptions} SwapErrorOptions */
 /** @typedef {import('./errors.js').BridgeErrorOptions} BridgeErrorOptions */
 /** @typedef {import('./errors.js').SupplyErrorOptions} SupplyErrorOptions */
@@ -109,5 +115,7 @@ export { default as FiatProtocol, IFiatProtocol } from './fiat-protocol.js'
 export { default as SwidgeProtocol, ISwidgeProtocol } from './swidge-protocol.js'
 
 export { default as SdaProtocol, ISdaProtocol } from './sda-protocol.js'
+
+export { default as X402Protocol, IX402Protocol } from './x402-protocol.js'
 
 export { AccountRequiredError, BorrowError, BorrowErrorReason, BridgeError, BridgeErrorReason, BuyError, BuyErrorReason, DisposalError, InvalidTokenError, MaximumFeeExceededError, NoSuchElementError, NotImplementedError, ProviderError, ProviderRequiredError, ReadOnlyAccountRequiredError, RepayError, RepayErrorReason, SdaError, SdaErrorReason, SellError, SellErrorReason, SupplyError, SupplyErrorReason, SwapError, SwapErrorReason, SwidgeError, SwidgeErrorReason, UnsupportedOperationError, ValueError, WdkError, WithdrawError, WithdrawErrorReason } from './errors.js'

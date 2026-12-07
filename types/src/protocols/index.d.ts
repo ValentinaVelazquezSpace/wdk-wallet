@@ -62,6 +62,11 @@ export type SdaRecoverById = import("./sda-protocol.js").SdaRecoverById;
 export type SdaRecoverByAddress = import("./sda-protocol.js").SdaRecoverByAddress;
 export type SdaRecoveryOptions = import("./sda-protocol.js").SdaRecoveryOptions;
 export type SdaRecoveryResult = import("./sda-protocol.js").SdaRecoveryResult;
+export type X402ProtocolConfig = import("./x402-protocol.js").X402ProtocolConfig;
+export type X402PaymentIntent = import("./x402-protocol.js").X402PaymentIntent;
+export type X402TypedData = import("./x402-protocol.js").X402TypedData;
+export type X402AuthorizeRequest = import("./x402-protocol.js").X402AuthorizeRequest;
+export type X402AuthorizeResult = import("./x402-protocol.js").X402AuthorizeResult;
 export type SwapErrorOptions = import("./errors.js").SwapErrorOptions;
 export type BridgeErrorOptions = import("./errors.js").BridgeErrorOptions;
 export type SupplyErrorOptions = import("./errors.js").SupplyErrorOptions;
@@ -78,4 +83,5 @@ export { default as LendingProtocol, ILendingProtocol } from "./lending-protocol
 export { default as FiatProtocol, IFiatProtocol } from "./fiat-protocol.js";
 export { default as SwidgeProtocol, ISwidgeProtocol } from "./swidge-protocol.js";
 export { default as SdaProtocol, ISdaProtocol } from "./sda-protocol.js";
+export { default as X402Protocol, IX402Protocol } from "./x402-protocol.js";
 export { AccountRequiredError, BorrowError, BorrowErrorReason, BridgeError, BridgeErrorReason, BuyError, BuyErrorReason, DisposalError, InvalidTokenError, MaximumFeeExceededError, NoSuchElementError, NotImplementedError, ProviderError, ProviderRequiredError, ReadOnlyAccountRequiredError, RepayError, RepayErrorReason, SdaError, SdaErrorReason, SellError, SellErrorReason, SupplyError, SupplyErrorReason, SwapError, SwapErrorReason, SwidgeError, SwidgeErrorReason, UnsupportedOperationError, ValueError, WdkError, WithdrawError, WithdrawErrorReason } from "./errors.js";
